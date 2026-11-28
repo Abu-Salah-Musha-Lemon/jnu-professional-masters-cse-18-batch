@@ -388,12 +388,12 @@ SHA-512 (Secure Hash Algorithm 512) is a cryptographic hash function that conver
                         |
                         v
        Process each block sequentially:
-          +-----------------------------+
-          | Create the 80-word schedule |
-          | Perform 80 compression rounds|
-          | Add working variables to the|
-          | current hash state           |
-          +-----------------------------+
+          +-------------------------------+
+          | Create the 80-word schedule   |
+          | Perform 80 compression rounds |
+          | Add working variables to the  |
+          | current hash state            |
+          +-------------------------------+
                         |
                         v
              Updated hash state
@@ -413,7 +413,7 @@ Append one `1` bit to the message, then append enough `0` bits so that the messa
 
 **Step 2 — Divide into blocks**
 
-Divide the padded message into 1024-bit blocks ($M_1, M_2, \dots, M_N$).
+Divide the padded message into 1024-bit blocks ($M_1$, $M_2$, ......, $M_N$).
 
 **Step 3 — Prepare the message schedule**
 
@@ -488,7 +488,8 @@ $$
 \end{aligned}
 $$
 
-For each round, the working variables are updated using \(T_1\) and \(T_2\). All additions are performed modulo \(2^{64}\).
+For each round, the working variables are updated using $T_1$ and $T_2$. All additions are performed modulo $2^{64}$.
+
 
 **Step 6 — Update the hash state**
 
@@ -612,7 +613,7 @@ $$
 
 #### Step 3 — XOR the expanded right half with the first round key
 
-Let the 48-bit first-round key be \(K_1\). Define \(X\) as the XOR result:
+Let the 48-bit first-round key be $K_1$. Define $X$ as the XOR result:
 
 $$
 \begin{aligned}
