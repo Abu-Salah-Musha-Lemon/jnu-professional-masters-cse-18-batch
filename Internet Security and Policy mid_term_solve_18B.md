@@ -652,21 +652,25 @@ Rearrange the 32 S-box output bits using the standard DES P permutation table:
 #### Step 6 — Calculate the new left and right halves
 
 The DES Feistel round equations are:
+
 $$
-\begin{aligned}
-L_1 &= R_0 \\
-R_1 &= L_0 \oplus P(S(E(R_0) \oplus K_1))
-\end{aligned}
+L_1 = R_0
 $$
 
+$$
+R_1 = L_0 \oplus P(S(E(R_0) \oplus K_1))
+$$
 
 Thus:
+
 $$
 \begin{aligned}
-L_1 &= \texttt{E3F4D7A9} \\
+L_1 &= \texttt{E3F4D7A9} \\\\
 R_1 &= \texttt{0F23DDC2} \oplus P(S(\texttt{F07FA96AFD53} \oplus K_1))
 \end{aligned}
 $$
+
+
 
 #### Single-round DES diagram
 
