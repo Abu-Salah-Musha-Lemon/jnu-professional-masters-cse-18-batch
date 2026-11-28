@@ -1,12 +1,14 @@
-# Internet Security and Policy — CSE-5310 Mid-Term Examination 2026
-**M.Sc. in CSE Professional Program**
-**Course Code:** CSE-5310  
-**University:** Jagannath University  
-**Total Marks:** 20 | **Time:** 1 hour
+<div align="center">
+  
+#### Department of Computer Science and Engineering, Jagannath University <br> 
+**M.Sc. in CSE Professional Program** Mid-Term Examination 2026 (18B)<br>
+**Course Code:** CSE-5310  &emsp;**Course Title:** Internet Security and Policy<br>
+**Time:** 1 hour &emsp;**Total Marks:** 20 <br>
+   <i>**Instruction:** Answer the following questions.</i>
+  
+</div>
 
 ---
-
-## Original Question Paper and Complete Solutions
 
 ## Question 1
 
@@ -77,7 +79,7 @@ Computer A                                      Destination
     |                                                |
     |<--------- ICMP Echo Reply ---------------------|
     |                                                |
-    |       Connectivity response received          |
+    |       Connectivity response received           |
 ```
 
 **Difference:** ARP discovers a local-link MAC address from an IPv4 address. ICMP reports IP-level errors and supports network diagnostics.
@@ -261,7 +263,7 @@ Client                 Attacker                 Server
   |------ Message ------->|                       |
   |                       |------ Message ------->|
   |                       |                       |
-  |                       |<----- Response --------|
+  |                       |<----- Response -------|
   |<----- Response -------|                       |
 ```
 
