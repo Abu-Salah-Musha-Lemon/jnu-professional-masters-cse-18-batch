@@ -36,8 +36,7 @@ M.Sc. in Computer Science and Engineering (Professional)
 **a.** What is FTR? Write down the difference between bugs, errors and defects. **[3]**
 
 **b.** Assume that 30 errors have been introduced in the requirements model and that each error will be multiplied by a factor of 3:1 into design, and an additional 20 design errors are introduced. These are then amplified 4:1 into code, where an additional 40 errors are introduced.
-Assume further that all unit testing will find 30 percent of all errors, integration will find 40 percent of the remaining errors, and validation tests will find 50 percent of the remaining errors.
-No reviews are conducted. How many errors will be released to the field? **[7]**
+Assume further that all unit testing will find 30 percent of all errors, integration will find 40 percent of the remaining errors, and validation tests will find 50 percent of the remaining errors. No reviews are conducted. How many errors will be released to the field? **[7]**
 
 ## **Question 3**
 
@@ -222,7 +221,7 @@ $$
 
 ---
 
-## Q2(b). Calculation of Errors Released to the Field [7 Marks]
+## Q2(b).  Assume that 30 errors have been introduced in the requirements model and that each error will be multiplied by a factor of 3:1 into design, and an additional 20 design errors are introduced. These are then amplified 4:1 into code, where an additional 40 errors are introduced. Assume further that all unit testing will find 30 percent of all errors, integration will find 40 percent of the remaining errors, and validation tests will find 50 percent of the remaining errors. No reviews are conducted. How many errors will be released to the field? **[7]**
 
 ### Given information
 
